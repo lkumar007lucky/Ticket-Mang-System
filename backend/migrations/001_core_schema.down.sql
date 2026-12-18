@@ -1,0 +1,7 @@
+DROP TABLE IF EXISTS feedback;
+DROP TABLE IF EXISTS ticket_history;
+DROP TABLE IF EXISTS comments;
+DROP TABLE IF EXISTS tickets;
+DROP SEQUENCE IF EXISTS ticket_number_seq;
+DROP TABLE IF EXISTS users;
+DROP TABLE IF EXISTS departments;
