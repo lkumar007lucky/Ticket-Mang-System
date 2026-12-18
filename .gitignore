@@ -1,0 +1,9 @@
+.env
+backend/.env
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/server.exe
+backend/*.exe
+node_modules/
+frontend/dist/
+*.log
